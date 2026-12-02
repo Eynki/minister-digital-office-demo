@@ -1,0 +1,4 @@
+:HL["/minister-digital-office-demo/_next/static/chunks/1oj_9sxfo25tn.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"8XKbw9lEoQjkwpoOzB50c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
