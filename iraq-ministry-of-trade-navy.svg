@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="568" height="568" viewBox="13.33 1.31 568 568" role="img" aria-labelledby="title">
   <title id="title">جمهورية العراق - وزارة التجارة | Republic of Iraq - Ministry of Trade</title>
-  <rect id="background" x="13.33" y="1.31" width="568" height="568" fill="#182C49"/>
-  <g id="ministry-of-trade" fill="#355377" fill-rule="evenodd">
-    <g id="seal-rings" fill="none" stroke="#355377">
+  <g id="ministry-of-trade" fill="#4a82bf" fill-rule="evenodd">
+    <g id="seal-rings" fill="none" stroke="#4a82bf">
       <ellipse cx="297.33" cy="285.31" rx="261.36" ry="262.69" stroke-width="5.6"/>
       <ellipse cx="296.03" cy="281.44" rx="188.56" ry="186.63" stroke-width="5.2"/>
     </g>
