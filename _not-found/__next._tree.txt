@@ -1,4 +1,4 @@
-:HL["/minister-digital-office-demo/_next/static/chunks/3d1654tq_0ljo.css","style"]
+:HL["/minister-digital-office-demo/_next/static/chunks/1dth72j0h80u-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"w05dwgg8507k20yi97hOW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"svZ3dTxZMOd4lHSOZplxJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
