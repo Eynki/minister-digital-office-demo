@@ -1,6 +1,5 @@
-:HL["/minister-digital-office-demo/_next/static/chunks/267k8q8ftean9.css","style"]
-:HL["/minister-digital-office-demo/_next/static/chunks/3wk3nckqq9323.css","style"]
+:HL["/minister-digital-office-demo/_next/static/chunks/2d8jcpx1vmgj-.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"employee-affairs","h":96,"c":"$Q2"}]]
-0:{"b":"t1zJ74fmoGrscAe6qht6D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QylPjMhQO8Qqaca7nonI8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
